@@ -32,7 +32,7 @@ Checks (64 total; 63 under the Repair Titania goal)
 * Creator's Chamber - Succ-U-Bus
 * Creator's Chamber - Visited
 
-###Sculpture Chamber
+### Sculpture Chamber
 * Sculpture Chamber - Succ-U-Bus
 * Sculpture Chamber - Visited
 
